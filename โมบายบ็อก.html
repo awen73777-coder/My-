@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title></title>
+</head>
+
+<body>
+    
+</body>
+
+</html>
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LAVA-FRUIT | ร้านขายไอดี Blox Fruits สุดคุ้ม</title>
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #0f0e13;
+            --card-bg: #1a1823;
+            --lava-orange: #ff4500;
+            --lava-red: #ff2200;
+            --text-light: #ffffff;
+            --text-gray: #a0a0a0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Prompt', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        /* Navbar */
+        header {
+            background: rgba(15, 14, 19, 0.95);
+            border-bottom: 2px solid var(--lava-orange);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--text-light);
+            text-shadow: 0 0 10px var(--lava-orange);
+        }
+
+        .logo span {
+            color: var(--lava-orange);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 400;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--lava-orange);
+        }
+
+        .btn-login {
+            background: linear-gradient(45deg, var(--lava-orange), var(--lava-red));
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: 600;
+            box-shadow: 0 0 15px rgba(255, 69, 0, 0.4);
+            transition: 0.3s;
+        }
+
+        .btn-login:hover {
+            opacity: 0.9;
+            box-shadow: 0 0 25px rgba(255, 69, 0, 0.8);
+        }
+
+        /* Hero Section */
+        .hero {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+            background: linear-gradient(45deg, #ffcc00, var(--lava-orange), var(--lava-red));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            color: var(--text-gray);
+            font-size: 18px;
+        }
+
+        /* Product Section */
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            font-size: 24px;
+            margin-bottom: 20px;
+            border-left: 5px solid var(--lava-orange);
+            padding-left: 10px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .product-card {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #2a2638;
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--lava-orange);
+            box-shadow: 0 5px 20px rgba(255, 69, 0, 0.2);
+        }
+
+        .product-img {
+            width: 100%;
+            height: 160px;
+            background: #252230;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-gray);
+            font-weight: 600;
+        }
+
+        .product-body {
+            padding: 15px;
+        }
+
+        .product-title {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .product-price {
+            color: var(--lava-orange);
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .btn-buy {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            background: var(--lava-orange);
+            color: white;
+            text-align: center;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn-buy:hover {
+            background: var(--lava-red);
+        }
+
+        /* Footer */
+        footer {
+            background: #0a090d;
+            border-top: 1px solid #221f2e;
+            text-align: center;
+            padding: 20px;
+            color: var(--text-gray);
+            margin-top: 60px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">โมบาย<span>-บ็อก</span></div>
+            <ul class="nav-links">
+                <li><a href="#">หน้าแรก</a></li>
+                <li><a href="#">สินค้าทั้งหมด</a></li>
+                <li><a href="#">เติมเงิน</a></li>
+                <li><a href="#">ประวัติการสั่งซื้อ</a></li>
+            </ul>
+            <a href="#" class="btn-login">เข้าสู่ระบบ</a>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+        <h1>โมบายบ็อก ร้านขายไอดีบล็อกฟรุตราคาถูก 🔥</h1>
+        <p>ไอดีไคท์, ดาบKoko, ผลตื่นครบ, และไอดีสุ่มราคาประหยัด ปลอดภัย 100%</p>
+    </section>
+
+    <!-- Product Showcase -->
+    <div class="container">
+        <h2 class="section-title">📦 รายการสินค้าแนะนำ</h2>
+        <div class="product-grid">
+            <!-- สินค้าที่ 1 -->
+            <div class="product-card">
+                <div class="product-img">รูปภาพไอดี</div>
+                <div class="product-body">
+                    <div class="product-title">ID Max Level + ดาบคู่ + ผลปีศาจตื่น</div>
+                    <div class="product-price">150 บาท</div>
+                    <a href="#" class="btn-buy">สั่งซื้อสินค้า</a>
+                </div>
+            </div>
+            <!-- สินค้าที่ 2 -->
+            <div class="product-card">
+                <div class="product-img">รูปภาพไอดี</div>
+                <div class="product-body">
+                    <div class="product-title">ID สุ่มเวล 2500+ (ลุ้นผลเทพ)</div>
+                    <div class="product-price">50 บาท</div>
+                    <a href="#" class="btn-buy">สั่งซื้อสินค้า</a>
+                </div>
+            </div>
+            <!-- สินค้าที่ 3 -->
+            <div class="product-card">
+                <div class="product-img">รูปภาพไอดี</div>
+                <div class="product-body">
+                    <div class="product-title">ID Godhuman + Soul Guitar ครบเซ็ต</div>
+                    <div class="product-price">350 บาท</div>
+                    <a href="#" class="btn-buy">สั่งซื้อสินค้า</a>
+                </div>
+            </div>
+            <!-- สินค้าที่ 4 -->
+            <div class="product-card">
+                <div class="product-img">รูปภาพไอดี</div>
+                <div class="product-body">
+                    <div class="product-title">ID เริ่มต้น ผลเลопард ถาวร</div>
+                    <div class="product-price">200 บาท</div>
+                    <a href="#" class="btn-buy">สั่งซื้อสินค้า</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 LAVA-FRUIT. All Rights Reserved. | บริการจำหน่ายไอดีเกม Blox Fruits ยอดนิยม</p>
+    </footer>
+
+</body>
+</html>
